@@ -9,6 +9,7 @@ export interface IUserProgress extends Document {
   maxHearts: number;
   completedModules: Record<string, { stars: number; highScore: number }>;
   unlockedBadges: string[];
+  platformData?: Record<string, unknown>;
   updatedAt: Date;
 }
 
@@ -22,9 +23,10 @@ const UserProgressSchema: Schema = new Schema(
     maxHearts: { type: Number, default: 5 },
     completedModules: { type: Schema.Types.Mixed, default: {} },
     unlockedBadges: { type: [String], default: [] },
+    platformData: { type: Schema.Types.Mixed, default: {} }
   },
   {
-    timestamps: true,
+    timestamps: true
   }
 );
 

@@ -1,18 +1,11 @@
 import mongoose from 'mongoose';
 
-const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://karinganastudio23:VIbemongodb@cluster0.oe0akin.mongodb.net/ammuv?retryWrites=true&w=majority';
-
-if (!MONGODB_URI) {
-  throw new Error('Please define the MONGODB_URI environment variable inside .env');
-}
-
 interface MongooseCache {
   conn: typeof mongoose | null;
   promise: Promise<typeof mongoose> | null;
 }
 
 declare global {
-  // eslint-disable-next-line no-var
   var mongooseCache: MongooseCache | undefined;
 }
 
@@ -23,6 +16,11 @@ if (!cached) {
 }
 
 export async function connectToDatabase() {
+  const uri = process.env.MONGODB_URI;
+  if (!uri) {
+    throw new Error('MONGODB_URI não está definida nas variáveis de ambiente.');
+  }
+
   if (cached?.conn) {
     return cached.conn;
   }
@@ -30,11 +28,10 @@ export async function connectToDatabase() {
   if (!cached?.promise) {
     const opts = {
       bufferCommands: false,
+      serverSelectionTimeoutMS: 5000
     };
 
-    cached!.promise = mongoose.connect(MONGODB_URI, opts).then((m) => {
-      return m;
-    });
+    cached!.promise = mongoose.connect(uri, opts).then((m) => m);
   }
 
   try {

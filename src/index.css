@@ -1,38 +1,38 @@
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Outfit:wght@700;800;900&display=swap');
+@import './styles/platform.css';
 
 :root {
-  /* Duolingo Official Light Theme Palette */
-  --duo-green: #58cc02;
-  --duo-green-dark: #46a302;
-  --duo-green-light: #d7ffb8;
+  /* MuvLern White Theme Tokens */
+  --duo-green: #16a34a;
+  --duo-green-dark: #15803d;
+  --duo-green-light: #f0fdf4;
   
-  --duo-blue: #1cb0f6;
-  --duo-blue-dark: #1899d6;
-  --duo-blue-light: #ddf4ff;
+  --duo-blue: #3545d9;
+  --duo-blue-dark: #2836b8;
+  --duo-blue-light: #eef2ff;
   
-  --duo-red: #ff4b4b;
-  --duo-red-dark: #ea2b2b;
-  --duo-red-light: #ffdadc;
+  --duo-red: #dc2626;
+  --duo-red-dark: #b91c1c;
+  --duo-red-light: #fef2f2;
   
-  --duo-yellow: #ffc800;
-  --duo-yellow-dark: #e5a400;
-  --duo-yellow-light: #fff5c0;
+  --duo-yellow: #d97706;
+  --duo-yellow-dark: #b45309;
+  --duo-yellow-light: #fffbeb;
   
-  --duo-orange: #ff9600;
-  --duo-purple: #ce82ff;
+  --duo-orange: #d97706;
+  --duo-purple: #3545d9;
 
   --bg-page: #f8fafc;
   --bg-subtle: #ffffff;
   
-  --text-main: #4b4b4b;
-  --text-dark: #0f172a;
+  --text-main: #171717;
+  --text-dark: #171717;
   --text-muted: #64748b;
   
-  --border-light: #e2e8f0;
+  --border-light: #e5e7eb;
   --border-dark: #cbd5e1;
 
-  --shadow-tactile: 0 4px 0 #e2e8f0;
-  --shadow-button: 0 4px 0 #46a302;
+  --shadow-tactile: 0 2px 8px rgba(15, 23, 42, 0.05);
+  --shadow-button: 0 2px 8px rgba(53, 69, 217, 0.2);
 }
 
 * {
@@ -2331,6 +2331,171 @@ button:focus-visible {
   font-weight: 700;
   color: #334155;
   text-align: center;
+}
+
+/* ==========================================================================
+   GLOBAL WHITE THEME OVERRIDES FOR LEGACY COURSE & ADMIN COMPONENTS
+   ========================================================================== */
+
+.primary-btn {
+  background: #3545d9 !important;
+  border-bottom: 3px solid #2836b8 !important;
+  box-shadow: 0 4px 12px rgba(53, 69, 217, 0.22) !important;
+  text-transform: none !important;
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 600 !important;
+}
+
+.primary-btn:hover:not(:disabled) {
+  background: #2836b8 !important;
+}
+
+.welcome-banner-card {
+  background: #ffffff !important;
+  color: #171717 !important;
+  border: 1px solid #e5e7eb !important;
+  border-bottom: 1px solid #e5e7eb !important;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04) !important;
+}
+
+.welcome-title,
+.welcome-subtitle {
+  color: #171717 !important;
+}
+
+.welcome-subtitle {
+  color: #64748b !important;
+}
+
+.welcome-tag-pill {
+  background: #eef2ff !important;
+  border-color: #c7d2fe !important;
+  color: #3545d9 !important;
+}
+
+.welcome-highlight {
+  color: #3545d9 !important;
+  text-decoration-color: #3545d9 !important;
+}
+
+.welcome-audio-btn {
+  background: #f8fafc !important;
+  border-color: #e5e7eb !important;
+  color: #3545d9 !important;
+}
+
+.welcome-start-btn {
+  background: #3545d9 !important;
+  color: #ffffff !important;
+  border-bottom: 3px solid #2836b8 !important;
+  text-shadow: none !important;
+  box-shadow: 0 4px 14px rgba(53, 69, 217, 0.25) !important;
+}
+
+.topic-tab-active {
+  background: #3545d9 !important;
+  border-color: #3545d9 !important;
+  border-bottom-color: #2836b8 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(53, 69, 217, 0.22) !important;
+}
+
+.node-unlocked {
+  background: #3545d9 !important;
+  box-shadow: 0 6px 0 #2836b8, 0 10px 20px rgba(53, 69, 217, 0.25) !important;
+}
+
+.node-completed {
+  background: #16a34a !important;
+  box-shadow: 0 6px 0 #15803d, 0 10px 20px rgba(22, 163, 74, 0.22) !important;
+}
+
+.check-answer-btn,
+.banner-correct .next-exercise-btn {
+  background: #3545d9 !important;
+  border-bottom-color: #2836b8 !important;
+  box-shadow: 0 4px 12px rgba(53, 69, 217, 0.22) !important;
+  text-transform: none !important;
+}
+
+.admin-fullscreen,
+.admin-modal-card {
+  background: #f8fafc !important;
+}
+
+.admin-modal-header {
+  background: #ffffff !important;
+  color: #171717 !important;
+  border-bottom: 1px solid #e5e7eb !important;
+  box-shadow: none !important;
+}
+
+/* Force Admin Login Gate to White Theme (no dark panel) */
+.admin-login-overlay {
+  background: rgba(15, 23, 42, 0.35) !important;
+}
+
+.admin-login-left {
+  background: #eef2ff !important;
+  color: #171717 !important;
+  border-right: 1px solid #e5e7eb !important;
+}
+
+.admin-login-brand-name,
+.admin-login-tagline,
+.admin-login-stat-value {
+  color: #171717 !important;
+}
+
+.admin-login-brand-tag,
+.admin-login-desc,
+.admin-login-stat-label {
+  color: #64748b !important;
+}
+
+.admin-login-logo-badge,
+.admin-login-center-icon {
+  background: #ffffff !important;
+  border-color: #c7d2fe !important;
+  color: #3545d9 !important;
+}
+
+.admin-login-logo-badge svg,
+.admin-login-center-icon svg {
+  color: #3545d9 !important;
+}
+
+.admin-login-right {
+  background: #ffffff !important;
+  color: #171717 !important;
+}
+
+.admin-login-form-title {
+  color: #171717 !important;
+}
+
+.admin-login-creds,
+.admin-login-cred-pill {
+  background: #f8fafc !important;
+  border-color: #e5e7eb !important;
+}
+
+.admin-login-input {
+  background: #ffffff !important;
+  border-color: #e5e7eb !important;
+  color: #171717 !important;
+}
+
+.admin-login-submit {
+  background: #3545d9 !important;
+  border-bottom-color: #2836b8 !important;
+  box-shadow: 0 4px 12px rgba(53, 69, 217, 0.22) !important;
+}
+
+.admin-login-close {
+  background: #f8fafc !important;
+  border-color: #e5e7eb !important;
+  color: #64748b !important;
 }
 
 /* Responsive: stack left/right on small screens */
