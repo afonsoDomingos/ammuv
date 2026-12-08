@@ -35,7 +35,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         {/* Brand Logo */}
         <div className="brand-logo" onClick={onGoHome} role="button" tabIndex={0}>
           <img 
-            src="/MUVLOGO.png" 
+            src="/Mascote%20Coruja%20Verde%20Feliz.png" 
             alt="MuvLern Logo Icon" 
             className="brand-logo-img" 
           />

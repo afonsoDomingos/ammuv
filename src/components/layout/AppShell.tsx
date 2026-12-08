@@ -71,7 +71,7 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
       <aside className={`mv-sidebar ${collapsed ? 'collapsed' : ''}`}>
         <div className="mv-sidebar-header">
           <div className="mv-brand" onClick={() => handleNavigate('dashboard')} role="button" tabIndex={0}>
-            <img src="/MUVLOGO.png" alt="MuvLern" className="mv-brand-logo" />
+            <img src="/Mascote%20Coruja%20Verde%20Feliz.png" alt="MuvLern" className="mv-brand-logo" />
             {!collapsed && (
               <span className="mv-brand-name">
                 Muv<span>Lern</span>
@@ -152,7 +152,7 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
           <div className="mv-drawer-panel" onClick={(e) => e.stopPropagation()}>
             <div className="mv-sidebar-header">
               <div className="mv-brand" onClick={() => handleNavigate('dashboard')}>
-                <img src="/MUVLOGO.png" alt="MuvLern" className="mv-brand-logo" />
+                <img src="/Mascote%20Coruja%20Verde%20Feliz.png" alt="MuvLern" className="mv-brand-logo" />
                 <span className="mv-brand-name">
                   Muv<span>Lern</span>
                 </span>

@@ -86,7 +86,7 @@ export const OnboardingPage: React.FC = () => {
         }}
       >
         <div className="mv-brand">
-          <img src="/MUVLOGO.png" alt="MuvLern" className="mv-brand-logo" />
+          <img src="/Mascote%20Coruja%20Verde%20Feliz.png" alt="MuvLern" className="mv-brand-logo" />
           <span className="mv-brand-name">
             Muv<span>Lern</span>
           </span>

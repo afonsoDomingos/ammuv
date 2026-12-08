@@ -14,7 +14,8 @@ import {
 import { LEARNING_MODES } from '../data/platformData';
 import { usePlatform } from '../context/PlatformContext';
 import { generatePersonalizedPlan } from '../data/platformDefaults';
-import { ModeIllustration, TutorAvatar } from '../components/shared/PlatformArtwork';
+import { ModeIllustration } from '../components/shared/PlatformArtwork';
+import { Mascot } from '../components/Mascot';
 import { getLanguageLabel } from '../services/platformApi';
 
 export const DashboardPage: React.FC = () => {
@@ -45,12 +46,7 @@ export const DashboardPage: React.FC = () => {
         {/* Personalized Welcome Card */}
         <div className="mv-card" style={{ padding: '1.35rem 1.5rem', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '1rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-            <TutorAvatar
-              initials={selectedTutor.initials}
-              accentColor={selectedTutor.accentColor}
-              softBg={selectedTutor.softBg}
-              size={52}
-            />
+            <Mascot size="sm" mood="happy" />
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
                 <h1 style={{ fontSize: '1.35rem', margin: 0 }}>

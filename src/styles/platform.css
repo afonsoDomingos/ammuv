@@ -243,13 +243,13 @@ h1, h2, h3, h4 {
 }
 
 .mv-brand-logo {
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   border-radius: 10px;
   object-fit: contain;
-  background: var(--color-primary-soft);
-  padding: 3px;
-  border: 1px solid var(--color-primary-border);
+  background: #FFFFFF;
+  padding: 2px;
+  border: 1px solid var(--border-color);
 }
 
 .mv-brand-name {
